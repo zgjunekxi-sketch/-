@@ -1,0 +1,7 @@
+{
+  "name": "Image2Table Pro",
+  "description": "Convert images and documents into organized Excel spreadsheets instantly using Gemini AI. Perfect for digitizing invoices, receipts, and printed tables.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
